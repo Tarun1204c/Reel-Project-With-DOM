@@ -2,45 +2,42 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Reel Project with DOM</title>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css"rel="stylesheet"/>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="navbar">
-        <div class="icon">
-            <h2>Medium</h2>
+    <main>
+        <section>
+            <div class="allreels">
+                <div class="reel">
+                    <video autoplay loop muted src="./Reels/1 reel.mp4"></video>
+                    <div class="bottom">
+                        <div class="user">
+                            <img src="https://images.unsplash.com/photo-1627577279497-4b24bf1021b6?q=80&w=1049&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D" alt="">
+                            <h4>tarun.pandav</h4>
+                            <button>Follow</button>
+                        </div>
+                        <h3>Something Different</h3>
+                        <div class="right">
+                            <div class="like">
+                                <h4 class="like icon icon"><i class="ri-heart-3-line"></i></h4>
+                                <h6>200</h6>
+                            </div>
+                            <div class="comment">
+                                <h4 class="comment-icon icon"><i class="ri-chat-3-line"></i></h4>
+                                <h6>69</h6>
+                            </div>
+                            <div class="share">
+                                <h4 class="share-icon icon"><i class="ri-share-forward-line"></i></h4>
+                                <h6>88</h6>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
-            <a href=""> Our Story</a>
-            <a href="">MemberShip</a>
-            <a href="">Write</a>
-            <a href=""> Sign in</a>
-            <a id="btn">Get Started</a>
-        </div>
-    </div>
-
-<div class="hero">
-  <div class="hero-text">
-    <h1 id="myheading">Human <br> Stories & ideas</h1>
-    <p>A place to read , write, and deepen your understanding</p>
-    <button>Start reading</button>
-  </div>
-
-  <div class="hero-image">
-    <img src="https://www.ft.com/__origami/service/image/v2/images/raw/https%3A%2F%2Fd1e00ek4ebabms.cloudfront.net%2Fproduction%2Fbf93b7d1-bdbc-4c08-8b1d-a3b37fd9a9e4.jpg?source=next-article&fit=scale-down&quality=highest&width=700&dpr=1" alt="Stories image">
-  </div>
-  <div>
-  </div>
-</div>
-   <footer>
-      <nav>
-        <a href="">help</a>
-        <a href="">Status</a>
-        <a href="">About</a>
-        <a href="">Carrer</a>
-        <a href="">press</a>
-        <a href="">Blog</a>
-      </nav>
-    </footer>    
+        </section>
+    </main>
+    <script src="script.js"></script>
 </body>
 </html>

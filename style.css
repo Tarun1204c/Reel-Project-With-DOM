@@ -2,124 +2,147 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-
+    color : white
 }
-
-body{
-    margin: 0;
-    padding: 0;
-}
-
-.navbar{
-    background-color: beige;
-    display: flex;
-    flex-direction: row; 
-    height: 50px;
+html,body{
+    height : 100%;
     width: 100%;
-    border: none;
-    outline: none;
-    box-shadow: none;
-    border-bottom: none;
+    background-color: #000000;
+  
 }
-.icon{
-    border: none;
-    width: 50%;
-    outline: none;
-    box-shadow: none;
+main{
+    height: 100%;
+    width: 100%;
+    background: linear-gradient(to right bottom, rgb(26,26,26), rgb(35,35,35),black);
+    padding: 20px;
+    overflow: auto;
 }
+section{
+    height: 100%;
+    width: 350px;
+    background-color: black;
+    border-radius: 10px;
+    margin: auto;
+    
+}
+.allreels{
+    height: 100%;
+    width: 100%;
+    margin-bottom: 20px;
+    overflow: auto;
+    scroll-snap-type: y mandatory ;
+    scroll-behavior: smooth;
 
-.link{
-    border: 1px solid brown;
-    width: 50%;
 }
-img{
-    height: 150px;
-    width: 150px;
-    border-radius: 50%;
+.allreels::-webkit-scrollbar{
+    display: none;
+}
+.reel{
+    height: 100%;
+    width: 100%;
+    position: relative;
+    border-radius: 10px;
+    overflow: hidden;
+    scroll-snap-align: start;
+    scroll-snap-stop: always;
+}
+.reel video{
+    height: 100%;
+    width: 100%;
     object-fit: cover;
 }
-a{
-    text-decoration: none;
-    color: black;
-    padding:20px;
-
+.reel .bottom{
+    padding : 10px 10px;
+    background: linear-gradient(rgba(0,0,0,0),black );
+    width : 100%;
+    position: absolute;
+    bottom: 0;
 }
-#btn{
-    margin: 4px;
-    background-color: black;
-    color: white;
-    padding: 10px 20px;
-    border-radius: 10px;
-    text-decoration: none;
-}
-h2{
-    margin: 10px;
-}
-h1{
-    margin-top: 10px;
-    display: flex;
-    padding: 20px;
-    font-size: 100px;
-}
-h5{
-    margin: 0px;
-    padding: 10px;
-    font-size: 20px;
-}
-button{
-    margin: 10px;
-    padding: 10px 20px;
-    background-color: black;
-    color: white;
-    border-radius: 20px;
-    border: none;
-}
-.hero-text{
-    flex: 1;
-}
-.hero-img{
-    text-align: right;
-}   
-.hero-image img{
-    display: block;
-    margin-left: auto;
-    width: 700px;
-    height: auto;
-    display: flex;
-} 
-.hero{
+.bottom .user{
     display: flex;
     align-items: center;
-    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 20px;
 }
-footer{
-    background-color: beige;
-    width: 100%;
-    padding: 10px 20px;
-    margin: 0;
-    text-align: left;
-    border-top: 1px solid;
-    margin-top: 50px;
-    font-family: Arial, sans-serif;
-    border-top-left-radius: 30px;
-    border-top-right-radius: 30px;
-    border-bottom-left-radius: 30px;
-    border-bottom-right-radius: 30px;
+.bottom .user img{
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+    object-fit: cover;
+
 }
-footer nav a{
-    margin: 0 15px;
-    text-decoration: none;
-    color: black;
+.bottom .user button{
+    background-color: transparent;
+    padding: 2px 4px;
+    font-size: 12px;
     font-weight: 500;
-    transition: color 0.3s;
-    font-size: larger;
+    border-radius: 2px;
+    border: 1px solid white;
+}
+.bottom h3{
+    font-weight: 500;
+    font-size: 20px;
+}
+.right{
+    padding : 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    text-align: center;
+    width: 40px;
+    position: absolute;
+    right: 0;
+    /*transform: translate(100%);*/
+    bottom: 200%;
+    background: linear-gradient(transparent);
+
+}
+.right i{
+    font-size: 25px;
+    font-weight: 500;
+}
+.right h6{
+    font-size: 18px;
+    font-weight: 500;
+}
+.right > div{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 50px;
+    cursor: pointer;
+}
+.love{
+    color: red;
 }
 
-footer nav a:hover{
-    color: #555;
+.right > div h4{
+    pointer-events: none;
 }
-p{
-    margin-left: 20px;
-    font-size: large;
+.right > div h6{
+    pointer-events: none;
 }
-  
+.mute{
+    background-color: #333;
+    border-radius: 50%;
+    height: 50px;
+    width: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    position: absolute;
+    top: 10px;
+    right: 0;
+}
+.mute i{
+    font-size: 20px;
+    pointer-events: none;
+    
+
+}
+.mute:active{
+    scale: 0.95;
+}
